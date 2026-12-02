@@ -145,6 +145,38 @@
       margin-top: 20px;
     }
 
+    /* Completed tournament: details are collapsed by default. */
+    .home-event { padding: 40px 32px; background: var(--cream); }
+    .home-event-inner { max-width: 960px; margin: 0 auto; }
+    .home-event .section-label { margin-bottom: 10px; }
+    .home-event h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 500; line-height: 1.2; color: var(--dark-brown); margin-bottom: 12px; }
+    .event-meta { font-size: .85rem; color: var(--warm-gray); margin-bottom: 14px; }
+    .event-status { display: inline-block; padding: 2px 9px; margin-left: 8px; border: 1px solid var(--light-border); border-radius: 3px; font-size: .75rem; }
+    .event-intro { color: var(--muted-brown); line-height: 1.8; max-width: 850px; }
+    .event-details { margin-top: 18px; }
+    .event-details > summary { cursor: pointer; color: var(--dark-brown); font-weight: 600; padding: 10px 0; width: fit-content; min-height: 44px; }
+    .event-details > summary:focus-visible, .home-event a:focus-visible { outline: 2px solid var(--dark-brown); outline-offset: 5px; }
+    .event-expanded { border-top: 1px solid var(--light-border); margin-top: 12px; padding-top: 28px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+    .event-details h3 { font-family: var(--serif); font-size: 1.6rem; font-weight: 500; margin: 0 0 12px; color: var(--dark-brown); }
+    .event-details h3:not(:first-child) { margin-top: 28px; }
+    .event-judges, .event-rounds { list-style: none; padding: 0; margin: 0; }
+    .event-judges li { margin-bottom: 20px; line-height: 1.65; font-size: .92rem; color: var(--muted-brown); }
+    .event-judges a { font-weight: 600; color: var(--dark-brown); text-decoration: underline; text-underline-offset: 3px; }
+    .event-judges span { display: block; }
+    .event-judge-round { color: var(--warm-gray); font-size: .82rem; margin-top: 3px; }
+    .event-results { line-height: 1.8; color: var(--muted-brown); }
+    .event-rounds li { font-size: .92rem; line-height: 1.65; margin-bottom: 12px; color: var(--muted-brown); }
+    .event-rounds strong { display: block; color: var(--dark-brown); }
+    .event-poster { margin: 0; }
+    .event-poster img { display: block; width: 100%; height: auto; border: 1px solid var(--light-border); }
+    .event-poster figcaption, .event-affiliations { font-size: .78rem; color: var(--warm-gray); line-height: 1.6; margin-top: 12px; }
+    .event-poster a { display: block; }
+    @media (max-width: 680px) {
+      .home-event { padding: 32px 24px; }
+      .event-expanded { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+      .event-poster { max-width: 440px; }
+    }
+
     /* Published article feature */
     .home-publication {
       background: var(--ivory);
@@ -287,6 +319,65 @@
       </div>
     </div>
   </div>
+
+  <!-- Completed tournament: event information supplied by the organizers. -->
+  <section class="home-event" id="tournament-2026" aria-labelledby="tournament-2026-title">
+    <div class="home-event-inner">
+      <p class="section-label">Past Events</p>
+      <h2 id="tournament-2026-title">Inference Studios Philosophy Debate Tournament</h2>
+      <p class="event-meta"><time datetime="2026-08-08">August 8</time>&ndash;<time datetime="2026-08-22">22, 2026</time><span class="event-status">Completed</span></p>
+      <p class="event-intro">Eastside Philosophy helped develop, organize, and manage this international philosophy debate tournament for high-school and undergraduate students alongside our Virginia team, which runs Inference Studios.</p>
+      <details class="event-details">
+        <summary>More details</summary>
+        <div class="event-expanded">
+          <div>
+            <h3>Judges</h3>
+            <ul class="event-judges">
+              <li>
+                <a href="https://www.wycliffe.ox.ac.uk/people/dr-max-baker-hytch" target="_blank" rel="noopener noreferrer">Dr. Max Baker-Hytch</a>
+                <span>Tutorial Fellow in Philosophy, Wycliffe Hall, University of Oxford.</span>
+                <span>Research: epistemology and philosophy of religion.</span>
+                <span class="event-judge-round">Championship final &middot; August 22</span>
+              </li>
+              <li>
+                <a href="https://philosophy.brown.edu/people" target="_blank" rel="noopener noreferrer">Kimberly Ramos</a>
+                <span>PhD candidate in philosophy, Brown University.</span>
+                <span>Research interests: epistemology, philosophy of mind, and questions about selfhood and personal identity.</span>
+                <span class="event-judge-round">Semifinal: Jonathan vs. Rijul &middot; August 15</span>
+              </li>
+              <li>
+                <a href="https://www.faculty.uci.edu/profile/?facultyId=6341" target="_blank" rel="noopener noreferrer">Prof. Duncan Pritchard</a>
+                <span>Distinguished Professor of Philosophy, University of California, Irvine.</span>
+                <span>Research focuses on epistemology, including knowledge and skepticism.</span>
+                <span class="event-judge-round">Semifinal: Mason vs. Hesara &middot; August 15</span>
+              </li>
+              <li>
+                <a href="https://philosophy.jhu.edu/directory/olle-lovgren/" target="_blank" rel="noopener noreferrer">Olle L&ouml;vgren</a>
+                <span>Doctoral student in philosophy, Johns Hopkins University.</span>
+                <span>Research interests include consciousness and perception, early-modern thought, and Nietzsche.</span>
+              </li>
+            </ul>
+            <p class="event-affiliations">Universities identify the judges&rsquo; academic affiliations, not institutional sponsorship.</p>
+            <h3>Results</h3>
+            <p class="event-results"><strong>Champion:</strong> Mason<br><strong>Runner-up:</strong> Rijul</p>
+            <h3>Rounds &amp; propositions</h3>
+            <ol class="event-rounds">
+              <li><strong>August 8 &middot; Round of 16</strong>Moral realism is true.</li>
+              <li><strong>August 9 &middot; Quarterfinals</strong>Consciousness is best explained by physical processes.</li>
+              <li><strong>August 15 &middot; Semifinals</strong>Radical skeptical scenarios cannot be rationally disproven.</li>
+              <li><strong>August 22 &middot; Final</strong>God exists: a fundamental, powerful intentional being.</li>
+            </ol>
+          </div>
+          <figure class="event-poster">
+            <a href="images/inference-tournament-2026.png" target="_blank" rel="noopener noreferrer" aria-label="View original tournament poster at full size (opens in a new tab)">
+              <img src="images/inference-tournament-2026.png" alt="Original Inference Studios $1,000 Philosophy Debate Tournament poster listing judges Max Baker-Hytch, Kimberly Ramos, Duncan Pritchard, and Olle Lövgren." width="640" height="800" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Original tournament poster &middot; Completed August 2026. Registration is closed; registration information on the poster is archival. Select the poster to view it at full size.</figcaption>
+          </figure>
+        </div>
+      </details>
+    </div>
+  </section>
 
   <!-- Article published on PLATO -->
   <section class="home-publication" id="plato-article" aria-labelledby="plato-article-title">

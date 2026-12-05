@@ -425,6 +425,52 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
     </div>
 
+    <!-- Skyline High School Chapter — Washington -->
+    <div class="section" id="skyline-team">
+      <h2 class="team-section-title">Skyline High School Team <span style="font-family:var(--sans);font-size:0.55em;font-weight:400;color:var(--warm-gray);letter-spacing:0;text-transform:none;">(Washington)</span></h2>
+      <div class="team-grid">
+        <div class="team-card" onclick="openBio('skylineSungwoo')" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();openBio('skylineSungwoo');}">
+          <div class="team-avatar-wrap"><div class="team-avatar">
+            <img src="images/team-placeholder.svg" alt="Portrait placeholder for Sungwoo C." loading="lazy" width="400" height="500">
+          </div></div>
+          <h3>Sungwoo C.</h3>
+          <p class="role">Chapter President</p>
+        </div>
+
+        <div class="team-card" onclick="openBio('skylineGavin')" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();openBio('skylineGavin');}">
+          <div class="team-avatar-wrap"><div class="team-avatar">
+            <img src="images/team-placeholder.svg" alt="Portrait placeholder for Gavin L." loading="lazy" width="400" height="500">
+          </div></div>
+          <h3>Gavin L.</h3>
+          <p class="role">Vice President</p>
+        </div>
+
+        <div class="team-card" onclick="openBio('skylineSlava')" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();openBio('skylineSlava');}">
+          <div class="team-avatar-wrap"><div class="team-avatar">
+            <img src="images/team-placeholder.svg" alt="Portrait placeholder for Slava" loading="lazy" width="400" height="500">
+          </div></div>
+          <h3>Slava</h3>
+          <p class="role">Secretary</p>
+        </div>
+
+        <div class="team-card" onclick="openBio('skylineTiger')" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();openBio('skylineTiger');}">
+          <div class="team-avatar-wrap"><div class="team-avatar">
+            <img src="images/team-placeholder.svg" alt="Portrait placeholder for Tiger Y." loading="lazy" width="400" height="500">
+          </div></div>
+          <h3>Tiger Y.</h3>
+          <p class="role">Treasurer</p>
+        </div>
+
+        <div class="team-card" onclick="openBio('skylineScarlett')" role="button" tabindex="0" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault();openBio('skylineScarlett');}">
+          <div class="team-avatar-wrap"><div class="team-avatar">
+            <img src="images/team-placeholder.svg" alt="Portrait placeholder for Scarlett Z." loading="lazy" width="400" height="500">
+          </div></div>
+          <h3>Scarlett Z.</h3>
+          <p class="role">Director of Communications</p>
+        </div>
+      </div>
+    </div>
+
     <!-- Virginia Team -->
     <div class="section">
       <h2 class="team-section-title">Virginia Team <span style="font-family:var(--sans);font-size:0.55em;font-weight:400;color:var(--warm-gray);letter-spacing:0;text-transform:none;">(Thomas Jefferson Science &amp; Technology)</span></h2>
@@ -620,6 +666,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
   <script>
     const bios = {
+      skylineSungwoo: {"name": "Sungwoo C.", "role": "Chapter President", "bio": "Sungwoo enjoys writing and playing Valorant. His favorite book is No Longer Human by Osamu Dazai, and he is currently reading Infinite Jest by David Foster Wallace."},
+      skylineGavin: {"name": "Gavin L.", "role": "Vice President", "bio": "Gavin is passionate about reading and writing, especially poetry. His favorite books include The Lord of the Rings trilogy, The Silmarillion, and Dandelion Wine. His writing has appeared in literary magazines and received recognition in writing competitions. He also co-founded and serves as editor-in-chief of Hilltop Horizon Review, an international youth literary magazine. He brings his writing experience and enthusiasm to the club as Vice President."},
+      skylineSlava: {"name": "Slava", "role": "Secretary", "bio": "Slava joined the club after friends created a space around a topic that genuinely interested him. He is musically inclined and especially appreciates the writing in songs. He also hopes to explore novels and poetry."},
+      skylineTiger: {"name": "Tiger Y.", "role": "Treasurer", "bio": "Tiger serves as Treasurer for the 2026–2027 school year. His hobbies include cars, reading, and tennis, and Frankenstein is one of his favorite books. He values taking initiative and looks forward to what the club can accomplish together."},
+      skylineScarlett: {"name": "Scarlett Z.", "role": "Director of Communications", "bio": "Scarlett enjoys watching films, listening to music, collecting trinkets, reading manga, and trying food. She is especially interested in films adapted from literature, including Apocalypse Now, adapted from Heart of Darkness. That connection between film and literature encouraged her to join the club."},
+
       ethan: {"name": "Ethan de Guzman", "role": "Programming Lead", "bio": "Ethan de Guzman is a senior at the International School in Bellevue, Washington, where he serves as President of the National Technical Honor Society. As Eastside Philosophy’s Programming Lead, he helped build the website’s backend and contributed to its development and a range of other technical aspects of the organization. He is the founder and sole developer of Supper, an iOS app on the App Store that turns expiring groceries into recipes. He also co-leads MediGuard, a medication reminder app and connected device for seniors. MediGuard won the Best IoT & Connected Systems award at Frontier Cascadia and was a national finalist in the U.S. National Innovator Challenge. He also won SafeHack 2026 as the backend developer for ResQ, an emergency response platform. Outside of building, he tutors SAT math and teaches English to students in Taiwan."},
 
       yifan: {"name": "Yifan Gao", "role": "Member", "bio": "Yifan is a student from Jericho New York. As a debater, he loves critical and postmodern literature that challenges societal structures. Most notably, he enjoys reading Lacan, Baudrillard, Derrida and is currently trying to learn Bataille."},
